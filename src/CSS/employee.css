@@ -1,0 +1,52 @@
+.text-green{
+  color:green
+}
+.text-red{
+  color:red
+}
+/* --- SUMMARY CARDS STYLING --- */
+
+/* Outer container to arrange the cards horizontally */
+.summary-card-container {
+    display: flex;
+    justify-content: space-between; /* Spreads the cards out evenly */
+    gap: 20px; /* Space between the cards */
+    margin: 20px 0;
+}
+
+.metric-item {
+    flex: 1; /* Makes each card take up equal space */
+    padding: 20px;
+    border-radius: 8px;
+    /* Box shadow is key for the "lifted" look */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 80px; /* Ensures a consistent height */
+}
+.metric-label {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 5px;
+}
+.metric-value-icon {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.metric-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+.metric-icon {
+    font-size: 28px;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.metric-item:nth-child(1) .metric-icon { background-color: #b3e5fc; } /* Light Blue */
+.metric-item:nth-child(2) .metric-icon { background-color: #c8e6c9; } /* Light Green */
+.metric-item:nth-child(3) .metric-icon { background-color: #f8bbd0; } /* Light Pink */
+.metric-item:nth-child(4) .metric-icon { background-color: #ffe0b2; } /* Light Orange */
